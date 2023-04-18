@@ -9,3 +9,4 @@ How to run?
 How to generate code coverage report?
 
 By using command **ng test --no-watch --code-coverage**
+When we run the above command it will create a coverage folder. Inside the coverage folder, we can open index.html file which contains coverage information. 
